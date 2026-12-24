@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SuperNova Browser — Download for Windows</title>
+<meta name="description" content="Explore SuperNova, a Chromium-based browser for Windows with glass tabs, central search and history grouped by day.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body id="overview">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header><div class="wrap">
+<a class="brand" href="#overview"><img src="logo.svg" alt="">SuperNova</a>
+<nav aria-label="Main"><a href="#overview">Overview</a><a href="#features">Features</a><a href="#explore">Demos</a><a href="#install">Setup</a><a href="#faq">FAQ</a></nav>
+<a class="small" href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download</a>
+</div></header>
+<main>
+<section class="hero"><div class="sky" aria-hidden="true"></div><div class="wrap">
+<div class="intro">
+<h1>Meet<br><span>SuperNova.</span></h1>
+<p>A Chromium browser with glass tabs, a search bar that moves out of your way, and more room for the web.</p>
+<a class="cta" href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg>Download for Windows</a>
+<div class="meta">Windows x64 <i></i> v1.0.1</div>
+</div>
+<a class="scroll" href="#features"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Explore features</a>
+<button class="motion" aria-label="Pause sky animation" hidden>Ⅱ</button></div></section>
+<section class="wrap features" id="features">
+<p class="eyebrow">Browser tour</p><h2>Inside SuperNova</h2>
+<div class="tour">
+<div class="choices">
+<button aria-pressed="true">Search from the center<span>Try a search or pick a shortcut in the preview to see the search bar rise into the address orb.</span></button>
+<button aria-pressed="false">Compact navigation<span>Hover over the glass orb to see the address. Press Ctrl + L to edit the current address.</span></button>
+<button aria-pressed="false">History by day<span>Hover over a date to revisit the pages you opened that day, or search across your history.</span></button>
+</div>
+<div class="stage" role="group" aria-label="Interactive SuperNova preview">
+<div class="window">
+<div class="bar">
+  <span class="tab"><img src="logo.svg" alt=""><span>New Tab</span> ×</span>
+  <span aria-hidden="true" class="plus">+</span>
+  <span class="arrows" aria-hidden="true"><svg viewBox="0 0 72 20"><path d="M17 10H3m6-6-6 6 6 6M28 10h14m-6-6 6 6-6 6M68 8a7 7 0 1 0 0 5M68 3v5h-5"/></svg></span>
+  <button class="orb" aria-label="Show address" title="Show address"><img src="logo.svg" alt=""><span>chrome://newtab/</span></button>
+  <span class="menu" aria-hidden="true">⋮</span>
+  <span class="caption" aria-hidden="true">−　□　×</span>
+</div>
+<div class="demo home">
+  <strong><img src="logo.svg" alt="">SuperNova</strong>
+  <form class="search" aria-label="Search animation preview"><input aria-label="Try a search in the preview" placeholder="Search or enter address" autocomplete="off"><button aria-label="Play search animation">→</button></form>
+  <div class="sites"><button>Chromium</button><button>NASA Science</button><button>GitHub</button></div>
+</div>
+<div class="demo compact" hidden>
+  <img src="logo.svg" alt="">
+  <strong>One row for everything</strong>
+  <p>Hover over the orb or tap it to reveal the address.</p>
+</div>
+<div class="demo history" hidden>
+  <strong>History</strong>
+  <details open><summary>Today <span>2 visits</span></summary><p>10:42　The Chromium Projects<br>09:15　NASA Science</p></details>
+  <details><summary>Yesterday <span>1 visit</span></summary><p>16:20　GitHub</p></details>
+</div>
+</div></div>
+</div>
+</section>
+<section class="wrap explore" id="explore">
+  <p class="eyebrow">Interactive demos</p>
+  <h2>Try the controls</h2>
+  <div class="grid">
+    <article class="finder">
+      <h3>Find a tab</h3>
+      <p>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> in SuperNova to search open tabs. Try filtering these examples.</p>
+      <div class="pane">
+        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="Filter example tabs" placeholder="Search tabs"></label>
+        <ul>
+          <li><b>✦</b>NASA Science<small>science.nasa.gov</small></li>
+          <li><b>◉</b>Chromium<small>chromium.org</small></li>
+          <li><b>⌘</b>GitHub<small>github.com</small></li>
+        </ul>
+        <output hidden>No matching tabs</output>
+      </div>
+    </article>
+    <article class="privacy">
+      <h3>Singularity</h3>
+      <p>Close all Incognito windows across profiles while keeping regular windows open. Unsaved private work is lost.</p>
+      <div class="stack" aria-hidden="true">
+        <div><img src="logo.svg" alt="">Regular window</div>
+        <div>Incognito · 1</div>
+        <div>Incognito · 2</div>
+      </div>
+      <button class="small" id="simulate">Preview closing private windows</button>
+      <span class="sr" role="status" id="result"></span>
+    </article>
+  </div>
+</section>
+<section class="wrap install" id="install">
+  <p class="eyebrow">Windows x64 &middot; v1.0.1</p>
+  <h2>Get started with SuperNova</h2>
+  <ol>
+    <li><h3>Download the installer</h3><p>Save the Windows installer.</p></li>
+    <li><h3>Run setup</h3><p>Open <b>SuperNova-Setup-1.0.1-win-x64.exe</b> and follow the setup instructions.</p></li>
+    <li><h3>Make it yours</h3><p>Open Settings to choose your search engine or import bookmarks and selected preferences from Chrome.</p></li>
+  </ol>
+  <a class="cta" href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download SuperNova</a>
+</section>
+<section class="wrap faq" id="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How do I install SuperNova?</summary><p>Download the Windows installer, open <b>SuperNova-Setup-1.0.1-win-x64.exe</b> and follow the prompts. Once installed, open SuperNova from the Start menu.</p></details>
+<details><summary>Which devices are supported?</summary><p>This download is for 64-bit Windows PCs with Intel or AMD processors. Builds for macOS, Linux and mobile devices are unavailable.</p></details>
+<details><summary>Can I bring my bookmarks from Chrome?</summary><p>Yes. Open SuperNova Settings and choose the Chrome import option to bring over web bookmarks and selected preferences. Passwords require a separate CSV import.</p></details>
+<details><summary>Is SuperNova based on Chrome?</summary><p>SuperNova uses Chromium, the open-source project behind Google Chrome. This release is built on Chromium 159.0.8154.59. You can find open-source notices at chrome://credits.</p></details>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#overview"><img src="logo.svg" alt="">SuperNova</a><a href="#overview">Back to top ↑</a></footer>
+<dialog aria-labelledby="setup"><form method="dialog"><button aria-label="Close">×</button></form><img src="logo.svg" alt=""><h2 id="setup">Install SuperNova</h2><p>Once the download finishes, open <b>SuperNova-Setup-1.0.1-win-x64.exe</b> and follow the setup instructions.</p><a href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download>Download again ↓</a></dialog>
+<script src="tour.js"></script>
+</body></html>
