@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="logo.svg" alt="Eclipse Aurora logo" width="80">
-  <img src="logo-space.svg" alt="Eclipse Deep Space logo" width="80">
-  <img src="logo-solar.svg" alt="Eclipse Solar Eclipse logo" width="80">
+  <img src="logo-aurora.svg" alt="Eclipse Aurora logo" width="80">
+  <img src="logo-deep-space.svg" alt="Eclipse Deep Space logo" width="80">
+  <img src="logo-solar-eclipse.svg" alt="Eclipse Solar Eclipse logo" width="80">
 </p>
 
 <h1 align="center">Eclipse Browser</h1>
