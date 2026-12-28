@@ -1,118 +1,242 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="solar">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SuperNova Browser — Download for Windows</title>
-<meta name="description" content="Explore SuperNova, a Chromium-based browser for Windows with glass tabs, central search and history grouped by day.">
-<link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="tour.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eclipse Browser for Windows — Themes, Features &amp; Setup</title>
+  <meta name="description" content="Meet Eclipse, a Chromium browser for Windows. Preview three themes with distinct logo colors, try the search controls, and explore built-in ad blocking and feedback.">
+  <meta name="theme-color" content="#08070b">
+  <link rel="icon" type="image/svg+xml" href="logo-solar.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tour.css">
+  <script src="tour.js" defer></script>
 </head>
 <body id="overview">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-</defs></svg>
-<header><div class="wrap">
-<a class="brand" href="#overview"><img src="logo.svg" alt="">SuperNova</a>
-<nav aria-label="Main"><a href="#overview">Overview</a><a href="#features">Features</a><a href="#explore">Demos</a><a href="#install">Setup</a><a href="#faq">FAQ</a></nav>
-<a class="small" href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download</a>
-</div></header>
-<main>
-<section class="hero"><div class="sky" aria-hidden="true"></div><div class="wrap">
-<div class="intro">
-<h1>Meet<br><span>SuperNova.</span></h1>
-<p>A Chromium browser with glass tabs, a search bar that moves out of your way, and more room for the web.</p>
-<a class="cta" href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg>Download for Windows</a>
-<div class="meta">Windows x64 <i></i> v1.0.1</div>
-</div>
-<a class="scroll" href="#features"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Explore features</a>
-<button class="motion" aria-label="Pause sky animation" hidden>Ⅱ</button></div></section>
-<section class="wrap features" id="features">
-<p class="eyebrow">Browser tour</p><h2>Inside SuperNova</h2>
-<div class="tour">
-<div class="choices">
-<button aria-pressed="true">Search from the center<span>Try a search or pick a shortcut in the preview to see the search bar rise into the address orb.</span></button>
-<button aria-pressed="false">Compact navigation<span>Hover over the glass orb to see the address. Press Ctrl + L to edit the current address.</span></button>
-<button aria-pressed="false">History by day<span>Hover over a date to revisit the pages you opened that day, or search across your history.</span></button>
-</div>
-<div class="stage" role="group" aria-label="Interactive SuperNova preview">
-<div class="window">
-<div class="bar">
-  <span class="tab"><img src="logo.svg" alt=""><span>New Tab</span> ×</span>
-  <span aria-hidden="true" class="plus">+</span>
-  <span class="arrows" aria-hidden="true"><svg viewBox="0 0 72 20"><path d="M17 10H3m6-6-6 6 6 6M28 10h14m-6-6 6 6-6 6M68 8a7 7 0 1 0 0 5M68 3v5h-5"/></svg></span>
-  <button class="orb" aria-label="Show address" title="Show address"><img src="logo.svg" alt=""><span>chrome://newtab/</span></button>
-  <span class="menu" aria-hidden="true">⋮</span>
-  <span class="caption" aria-hidden="true">−　□　×</span>
-</div>
-<div class="demo home">
-  <strong><img src="logo.svg" alt="">SuperNova</strong>
-  <form class="search" aria-label="Search animation preview"><input aria-label="Try a search in the preview" placeholder="Search or enter address" autocomplete="off"><button aria-label="Play search animation">→</button></form>
-  <div class="sites"><button>Chromium</button><button>NASA Science</button><button>GitHub</button></div>
-</div>
-<div class="demo compact" hidden>
-  <img src="logo.svg" alt="">
-  <strong>One row for everything</strong>
-  <p>Hover over the orb or tap it to reveal the address.</p>
-</div>
-<div class="demo history" hidden>
-  <strong>History</strong>
-  <details open><summary>Today <span>2 visits</span></summary><p>10:42　The Chromium Projects<br>09:15　NASA Science</p></details>
-  <details><summary>Yesterday <span>1 visit</span></summary><p>16:20　GitHub</p></details>
-</div>
-</div></div>
-</div>
-</section>
-<section class="wrap explore" id="explore">
-  <p class="eyebrow">Interactive demos</p>
-  <h2>Try the controls</h2>
-  <div class="grid">
-    <article class="finder">
-      <h3>Find a tab</h3>
-      <p>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> in SuperNova to search open tabs. Try filtering these examples.</p>
-      <div class="pane">
-        <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="Filter example tabs" placeholder="Search tabs"></label>
-        <ul>
-          <li><b>✦</b>NASA Science<small>science.nasa.gov</small></li>
-          <li><b>◉</b>Chromium<small>chromium.org</small></li>
-          <li><b>⌘</b>GitHub<small>github.com</small></li>
-        </ul>
-        <output hidden>No matching tabs</output>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#overview"><img data-logo src="logo-solar.svg" alt="">Eclipse</a>
+      <nav aria-label="Main">
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#explore">Demos</a>
+        <a href="#install">Setup</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="small" href="https://github.com/japsaini0/Eclipse/releases" target="_blank" rel="noopener">
+        Releases <svg aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="intro">
+          <h1 id="title">Meet <span>Eclipse</span></h1>
+          <p>A Chromium browser for Windows with built-in ad blocking, quick search, and a new tab you can make your own.</p>
+          <a class="cta" data-installer href="https://github.com/japsaini0/Eclipse/releases" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#windows"/></svg>Get Eclipse for Windows
+          </a>
+          <div class="meta">Windows x64 <i></i> <span data-source>GitHub Releases</span></div>
+        </div>
+        <div class="themes" id="themes">
+          <p id="theme-hint">Preview three themes, each with its own logo color.</p>
+          <div class="picker" role="group" aria-label="Preview a theme" aria-describedby="theme-hint">
+            <button data-scene="aurora" aria-pressed="false"><img src="logo.svg" alt="">Aurora</button>
+            <button data-scene="space" aria-pressed="false"><img src="logo-space.svg" alt="">Deep Space</button>
+            <button data-scene="solar" aria-pressed="true"><img src="logo-solar.svg" alt="">Solar Eclipse</button>
+          </div>
+        </div>
+        <a class="scroll" href="#features">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Explore features
+        </a>
+        <button class="motion" aria-label="Pause sky animation" hidden>Ⅱ</button>
       </div>
-    </article>
-    <article class="privacy">
-      <h3>Singularity</h3>
-      <p>Close all Incognito windows across profiles while keeping regular windows open. Unsaved private work is lost.</p>
-      <div class="stack" aria-hidden="true">
-        <div><img src="logo.svg" alt="">Regular window</div>
-        <div>Incognito · 1</div>
-        <div>Incognito · 2</div>
+    </section>
+
+    <section class="wrap features" id="features">
+      <p class="eyebrow">Browser tour</p>
+      <h2>Inside Eclipse</h2>
+      <div class="tour">
+        <div class="choices">
+          <button aria-pressed="true" aria-controls="new-tab">Search your way
+            <span>Pick a search engine or try Google AI Mode. Type a query to preview the animation. Your text stays on this page.</span>
+          </button>
+          <button aria-pressed="false" aria-controls="navigation">Compact navigation
+            <span>Hover over the address orb or tap it to see the current URL. In Eclipse, press Ctrl + L to edit it.</span>
+          </button>
+          <button aria-pressed="false" aria-controls="history">History by day
+            <span>Open a date to revisit the pages you viewed that day. In Eclipse, you can also search across dates.</span>
+          </button>
+          <button aria-pressed="false" aria-controls="feedback">Built-in feedback form
+            <span>Open the Eclipse menu and choose <b>Send feedback</b> to report a bug, request a feature, or tell us how browsing feels. Email is optional.</span>
+          </button>
+        </div>
+        <div class="stage" role="group" aria-label="Interactive Eclipse preview">
+          <div class="window">
+            <div class="bar">
+              <span class="tab"><img data-logo src="logo-solar.svg" alt=""><span>New Tab</span> ×</span>
+              <span aria-hidden="true" class="plus">+</span>
+              <span class="arrows" aria-hidden="true"><svg viewBox="0 0 72 20"><path d="M17 10H3m6-6-6 6 6 6M28 10h14m-6-6 6 6-6 6M68 8a7 7 0 1 0 0 5M68 3v5h-5"/></svg></span>
+              <button class="orb" aria-label="Show address" aria-expanded="false"><img data-logo src="logo-solar.svg" alt=""><span>chrome://newtab/</span></button>
+              <span class="menu" aria-hidden="true">⋮</span>
+              <span class="caption" aria-hidden="true">−　□　×</span>
+            </div>
+            <div class="demo home" id="new-tab" data-title="New Tab" data-address="chrome://newtab/">
+              <strong><img data-logo src="logo-solar.svg" alt="">Eclipse</strong>
+              <div class="new-tab-content">
+                <p class="today">☼ &nbsp; On this day · 20 July</p>
+                <p class="fact">Apollo 11’s Eagle landed on the Moon.</p>
+                <p class="topic">Technology · 1969</p>
+                <form class="search" aria-label="Search animation preview">
+                  <select aria-label="Preview search engine">
+                    <option>Google</option><option>Bing</option><option>DuckDuckGo</option><option>Brave Search</option>
+                  </select>
+                  <input aria-label="Try a search in the preview" placeholder="Ask anything" autocomplete="off" maxlength="256">
+                  <button type="button" class="ai" aria-pressed="true">✦ AI Mode</button>
+                  <button aria-label="Play search animation">→</button>
+                </form>
+                <div class="sites"><button>Chromium</button><button>NASA Science</button><button>GitHub</button></div>
+              </div>
+              <label class="customize">
+                <span class="sr">Preview theme</span>
+                <select id="preview-theme" aria-label="Preview theme">
+                  <option value="aurora">Aurora</option><option value="space">Deep Space</option><option value="solar" selected>Solar Eclipse</option>
+                </select>
+              </label>
+            </div>
+            <div class="demo compact" id="navigation" data-title="Chromium" data-address="www.chromium.org" hidden>
+              <img data-logo src="logo-solar.svg" alt="">
+              <strong>One row for everything</strong>
+              <p>Hover over the orb or tap it to reveal the address.</p>
+            </div>
+            <div class="demo history" id="history" data-title="History" data-address="chrome://history/" hidden>
+              <strong>History</strong>
+              <details open><summary>Today <span>2 visits</span></summary><p>10:42　The Chromium Projects<br>09:15　NASA Science</p></details>
+              <details><summary>Yesterday <span>1 visit</span></summary><p>16:20　GitHub</p></details>
+            </div>
+            <div class="demo feedback" id="feedback" data-title="Send feedback" data-address="chrome://eclipse-feedback/" hidden>
+              <button aria-haspopup="dialog">
+                <img src="screenshots/feedback.png" loading="lazy" alt="Eclipse feedback form with a title, detailed description, and optional email">
+                <span>View form <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+              </button>
+            </div>
+          </div>
+          <span class="sr" role="status" id="preview-status"></span>
+        </div>
       </div>
-      <button class="small" id="simulate">Preview closing private windows</button>
-      <span class="sr" role="status" id="result"></span>
-    </article>
-  </div>
-</section>
-<section class="wrap install" id="install">
-  <p class="eyebrow">Windows x64 &middot; v1.0.1</p>
-  <h2>Get started with SuperNova</h2>
-  <ol>
-    <li><h3>Download the installer</h3><p>Save the Windows installer.</p></li>
-    <li><h3>Run setup</h3><p>Open <b>SuperNova-Setup-1.0.1-win-x64.exe</b> and follow the setup instructions.</p></li>
-    <li><h3>Make it yours</h3><p>Open Settings to choose your search engine or import bookmarks and selected preferences from Chrome.</p></li>
-  </ol>
-  <a class="cta" href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download SuperNova</a>
-</section>
-<section class="wrap faq" id="faq">
-<h2>Frequently asked questions</h2>
-<details><summary>How do I install SuperNova?</summary><p>Download the Windows installer, open <b>SuperNova-Setup-1.0.1-win-x64.exe</b> and follow the prompts. Once installed, open SuperNova from the Start menu.</p></details>
-<details><summary>Which devices are supported?</summary><p>This download is for 64-bit Windows PCs with Intel or AMD processors. Builds for macOS, Linux and mobile devices are unavailable.</p></details>
-<details><summary>Can I bring my bookmarks from Chrome?</summary><p>Yes. Open SuperNova Settings and choose the Chrome import option to bring over web bookmarks and selected preferences. Passwords require a separate CSV import.</p></details>
-<details><summary>Is SuperNova based on Chrome?</summary><p>SuperNova uses Chromium, the open-source project behind Google Chrome. This release is built on Chromium 159.0.8154.59. You can find open-source notices at chrome://credits.</p></details>
-</section>
-</main>
-<footer class="wrap"><a class="brand" href="#overview"><img src="logo.svg" alt="">SuperNova</a><a href="#overview">Back to top ↑</a></footer>
-<dialog aria-labelledby="setup"><form method="dialog"><button aria-label="Close">×</button></form><img src="logo.svg" alt=""><h2 id="setup">Install SuperNova</h2><p>Once the download finishes, open <b>SuperNova-Setup-1.0.1-win-x64.exe</b> and follow the setup instructions.</p><a href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe" download>Download again ↓</a></dialog>
-<script src="tour.js"></script>
-</body></html>
+      <div class="highlights">
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 4v5q0 7-9 11-9-4-9-11V6zM8 12l3 3 5-6"/></svg>
+          <h3>Ad blocking</h3>
+          <p>Block known third-party ad requests. Allow ads for the current tab or save an exception for a site you support.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a6 6 0 0 1 6-5h2a6 6 0 0 1 6 5v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg>
+          <h3>Separate profiles</h3>
+          <p>Pick a profile from the orbit when you start Eclipse. Keep your work bookmarks, history, and settings separate from your personal ones.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5m4 0h9M3 12h10m4 0h4M3 18h3m4 0h11"/><circle cx="10" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>
+          <h3>Custom new tabs</h3>
+          <p>Use <b>Customize</b> to switch themes, adjust scene brightness, or hide quick links. Choose daily facts about physics or technology.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap explore" id="explore">
+      <p class="eyebrow">Interactive demos</p>
+      <h2>Try the controls</h2>
+      <div class="grid">
+        <article class="finder">
+          <h3>Find a tab</h3>
+          <p>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> in Eclipse to search open tabs. Try filtering these examples.</p>
+          <div class="pane">
+            <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="Filter example tabs" placeholder="Search tabs"></label>
+            <ul>
+              <li><b>✦</b>NASA Science<small>science.nasa.gov</small></li>
+              <li><b>◉</b>Chromium<small>chromium.org</small></li>
+              <li><b>⌘</b>GitHub<small>github.com</small></li>
+            </ul>
+            <output hidden>No matching tabs</output>
+          </div>
+        </article>
+        <article class="privacy">
+          <h3>Singularity</h3>
+          <p>Close all Incognito windows across profiles and keep regular windows open. Unsaved private work will be lost.</p>
+          <div class="stack" aria-hidden="true">
+            <div><img data-logo src="logo-solar.svg" alt="">Regular window</div>
+            <div>Incognito · 1</div>
+            <div>Incognito · 2</div>
+          </div>
+          <button class="small" id="simulate">Preview closing private windows</button>
+          <span class="sr" role="status" id="result"></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap install" id="install">
+      <p class="eyebrow">Windows x64</p>
+      <h2>Get started with Eclipse</h2>
+      <ol>
+        <li><h3>Get the installer</h3><p id="download-step">Open GitHub Releases and choose the Windows x64 installer from the latest Eclipse release.</p></li>
+        <li><h3>Run setup</h3><p>Open the downloaded installer, follow the prompts, and launch Eclipse.</p></li>
+        <li><h3>Choose your theme</h3><p>Pick a look on your first new tab. You can change it anytime with <b>Customize</b>.</p></li>
+      </ol>
+      <a class="cta" data-installer href="https://github.com/japsaini0/Eclipse/releases" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#windows"/></svg><span data-install-label>View Windows releases</span>
+      </a>
+    </section>
+    <section class="wrap faq" id="faq">
+      <h2>Frequently asked questions</h2>
+      <details>
+        <summary>What changes with each theme?</summary>
+        <p>Each theme has its own logo and color. Aurora uses mint green, Deep Space uses violet, and Solar Eclipse uses orange. Your choice also changes the new-tab scene, tabs, menus, and animations. <a href="#overview">Preview the themes above</a> or open a new tab in Eclipse and choose <b>Customize → Atmosphere</b>.</p>
+      </details>
+      <details>
+        <summary>How do I send feedback?</summary>
+        <p>Open the Eclipse menu and select <b>Send feedback</b>. In the built-in form, choose General feedback, Bug report, or Feature request. Add a title and description. You can leave your email blank or include it for a follow-up.</p>
+      </details>
+      <details>
+        <summary>Which search engines can I use?</summary>
+        <p>Use your browser default or choose Google, Bing, DuckDuckGo, or Brave Search from the new tab. With Google selected, you can turn AI Mode on or off beside the search field.</p>
+      </details>
+      <details>
+        <summary>Can I bring my bookmarks from Chrome?</summary>
+        <p>Yes. Open Settings, then <b>Essentials → Your profile &amp; imports → Import browser data</b>. Choose Chrome to import bookmarks and selected preferences. Passwords use a separate CSV import.</p>
+      </details>
+      <details>
+        <summary>Which devices are supported?</summary>
+        <p>Eclipse is available for 64-bit Windows PCs with Intel or AMD processors. There are currently no macOS, Linux, or mobile releases.</p>
+      </details>
+      <details>
+        <summary>Is Eclipse based on Chrome?</summary>
+        <p>Eclipse is an independent browser built on Chromium, the open-source project behind Google Chrome. View the open-source notices at <code>chrome://credits</code> in Eclipse.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#overview"><img data-logo src="logo-solar.svg" alt="">Eclipse</a>
+    <a href="https://github.com/japsaini0/Eclipse" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="#overview">Back to top ↑</a>
+  </footer>
+  <dialog id="form-preview" aria-label="Built-in feedback form preview">
+    <form method="dialog"><button aria-label="Close preview" autofocus>×</button></form>
+    <img src="screenshots/feedback.png" loading="lazy" alt="Aurora theme preview of the Eclipse feedback form. Choose general feedback, a bug report, or a feature request, then enter a title and description.">
+  </dialog>
+  <dialog id="setup-dialog" aria-labelledby="setup">
+    <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+    <img data-logo src="logo-solar.svg" alt="">
+    <h2 id="setup">Install Eclipse</h2>
+    <p>Once the download finishes, open the Windows installer and follow the setup instructions.</p>
+    <a data-installer href="https://github.com/japsaini0/Eclipse/releases">Download again ↓</a>
+  </dialog>
+</body>
+</html>

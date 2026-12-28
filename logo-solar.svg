@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Eclipse — Solar Eclipse</title>
+  <defs>
+    <linearGradient id="night" gradientUnits="userSpaceOnUse" x1="64" y1="5" x2="192" y2="251">
+      <stop stop-color="#50200b"/><stop offset=".5" stop-color="#220b04"/><stop offset="1" stop-color="#080303"/>
+    </linearGradient>
+    <radialGradient id="corona">
+      <stop offset=".68" stop-color="#ff902c"/><stop offset=".8" stop-color="#dc4104"/>
+      <stop offset="1" stop-color="#dc4104" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="184" y1="56" x2="72" y2="200">
+      <stop stop-color="#fff6bc"/><stop offset=".5" stop-color="#ff914d"/><stop offset="1" stop-color="#ff5b14"/>
+    </linearGradient>
+    <linearGradient id="moon" gradientUnits="userSpaceOnUse" x1="172" y1="70" x2="72" y2="200">
+      <stop stop-color="#36150c"/><stop offset=".5" stop-color="#0f0606"/><stop offset="1" stop-color="#050303"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" d="M128 5C222 5 251 34 251 128C251 222 222 251 128 251C34 251 5 222 5 128C5 34 34 5 128 5Z"/>
+  <circle fill="url(#corona)" cx="128" cy="128" r="122"/>
+  <circle fill="url(#sun)" cx="128" cy="128" r="94"/>
+  <circle fill="url(#moon)" cx="122" cy="134" r="76"/>
+  <path fill="#fffcdf" d="M189 26Q195.15 60.85 230 67Q195.15 73.15 189 108Q182.85 73.15 148 67Q182.85 60.85 189 26"/>
+</svg>

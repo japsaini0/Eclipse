@@ -1,73 +1,68 @@
 <p align="center">
-  <img src="logo.svg" alt="SuperNova logo" width="96">
+  <img src="logo.svg" alt="Eclipse Aurora logo" width="80">
+  <img src="logo-space.svg" alt="Eclipse Deep Space logo" width="80">
+  <img src="logo-solar.svg" alt="Eclipse Solar Eclipse logo" width="80">
 </p>
 
-<h1 align="center">SuperNova Browser</h1>
+<h1 align="center">Eclipse Browser</h1>
+
+<p align="center">An independent Chromium browser for Windows with customizable new tabs, built-in ad blocking, and a built-in feedback form.</p>
 
 <p align="center">
-  An independent Chromium-based browser with a purple glass interface, compact navigation, and animated browsing.
+  <a href="https://github.com/japsaini0/Eclipse/releases"><strong>Windows x64 releases</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#send-feedback">Send feedback</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/japsaini0/Eclipse/issues">GitHub Issues</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe"><strong>Download SuperNova for Windows</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://novasuper.vercel.app">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/japsaini0/SuperNova/releases">Releases</a>
-</p>
+## Choose your theme
 
-<p align="center">v1.0.1 · Windows x64 · Chromium 159.0.8154.59</p>
+Eclipse offers three themes. Each has its own logo and color, with matching tabs, menus, animations, and a new-tab scene.
 
-## Meet SuperNova
+| Theme | Logo | New tab |
+| --- | --- | --- |
+| Aurora | Mint green star and ribbons | Northern lights |
+| Deep Space | Violet ringed planet | A planet in a purple star field |
+| Solar Eclipse | Orange eclipse | A solar corona with a shortcut wheel on wide screens |
 
-SuperNova combines the Chromium browsing engine with a space-inspired interface. A central search field, purple glass controls, and compact tabs create a cohesive look across the browser.
+![Preview of the Eclipse theme picker showing all three scenes and logos](screenshots/theme-picker.png)
 
-![SuperNova new-tab page with its purple search field and glass menu](screenshots/new-tab.png)
+Choose a theme on your first new tab. To switch later, open **Customize → Atmosphere** on any new tab. You can also adjust brightness, show or hide quick links, and choose daily facts about physics or technology.
 
-*Browser development screenshot showing the new-tab design. The menu layout has evolved since this capture.*
+## Inside Eclipse
 
-## A closer look
+- **Search** from a new tab using the browser default, Google, Bing, DuckDuckGo, or Brave Search. With Google selected, you can switch AI Mode on or off.
+- **Compact navigation** keeps your tabs and controls in one row. Hover over the address orb to see the URL or press **Ctrl + L** to edit it.
+- **Ad blocking** filters known third-party ad requests. Allow ads temporarily in a tab or save a site exception.
+- **Profiles** keep bookmarks, history, and settings separate. Choose your profile from the orbital picker when you launch Eclipse.
+- **History** groups visits by day. Expand a date or search for a page.
+- **Singularity** closes Incognito windows across profiles while leaving regular windows open. Save private work first.
+- **Extensions** let you add and manage Chromium-compatible tools.
 
-### Compact navigation
+## Send feedback
 
-The tabs, navigation buttons, and address orb share the header. The orb displays the current site's icon and can expand to reveal the address.
+Open the Eclipse menu and choose **Send feedback**. The built-in feedback form accepts **General feedback**, **Bug report**, and **Feature request**. Enter a title and description. Email is optional, and you can choose whether to include your browser version and operating system.
 
-![SuperNova tab bar, glass navigation and compact address orb](screenshots/glass-toolbar.png)
+<details>
+<summary>Preview the feedback form</summary>
 
-### Separate browser profiles
+![Eclipse feedback form in the Aurora theme](screenshots/feedback.png)
 
-Create separate profiles for work and personal browsing, or use Guest mode for temporary browsing.
+</details>
 
-![SuperNova profile chooser](screenshots/profiles.png)
+You can also report public issues on [GitHub](https://github.com/japsaini0/Eclipse/issues).
 
-*The profile chooser image is edited from a Windows browser screenshot, with generic names and avatars for privacy.*
+## Install on Windows
 
-## Features
+1. Open [Eclipse Releases](https://github.com/japsaini0/Eclipse/releases) and select the Windows x64 installer for your Intel or AMD PC.
+2. Verify the download against the release checksum when one is provided. Open the installer and follow the prompts.
+3. Launch Eclipse and choose your theme.
+4. To bring over bookmarks and supported Chrome preferences, open **Settings → Essentials → Your profile & imports → Import browser data**. Passwords use a separate CSV import.
 
-| Feature | What it does |
-| --- | --- |
-| Glass interface | Purple glass styling, rounded tabs, and compact navigation controls. |
-| Central search | Search or enter a URL from the new-tab page, with an animated transition into the toolbar. |
-| Address orb | Compact site icon with an expandable address field. |
-| Organized history | Browse visits grouped by day, search history, and remove unwanted entries. |
-| Settings | Manage search, appearance, browsing preferences, and import options. |
-| Singularity | Close Incognito windows together while leaving regular windows open. Unsaved private work may be lost. |
-| Chrome import | Import local web bookmarks and selected preferences. Passwords use a separate CSV workflow. |
-| Extensions | Discover and manage Chromium-compatible browser extensions. |
-| Update notifications | Receive a notification when a new SuperNova release is available. |
+The installer is currently unsigned. Use the official release page and check the file before running it. To calculate its SHA-256 hash in PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath ".\installer.exe"` with the downloaded filename in place of `installer.exe`.
 
-## Download and install
-
-The current release is available for 64-bit Windows PCs with Intel or AMD processors.
-
-1. [Download SuperNova Setup v1.0.1](https://github.com/japsaini0/SuperNova/releases/download/v1.0.1/SuperNova-Setup-1.0.1-win-x64.exe).
-2. Open the downloaded setup executable and follow its instructions.
-3. Launch SuperNova from the Start menu.
-4. Open Settings to personalize the browser and import supported browsing data.
-
-The installer is currently unsigned. Download it from the official release link and verify its checksum. Do not bypass security warnings for unexpected or unverified files.
-
-To calculate the downloaded installer's SHA-256 hash, run `Get-FileHash .\SuperNova-Setup-1.0.1-win-x64.exe -Algorithm SHA256` in PowerShell. Compare it with a checksum published through an official SuperNova release before relying on it.
+Eclipse currently targets 64-bit Windows. There are no macOS, Linux, or mobile releases.
 
 ## Keyboard shortcuts
 
@@ -77,27 +72,14 @@ To calculate the downloaded installer's SHA-256 hash, run `Get-FileHash .\SuperN
 | Ctrl + L | Edit the current address |
 | Ctrl + Shift + A | Search tabs |
 | Ctrl + Shift + N | Open an Incognito window |
-| Ctrl + Shift + F8 | Singularity, when the default shortcut is enabled |
+| Ctrl + Shift + F8 | Run Singularity when its default shortcut is enabled |
 | Ctrl + H | View browsing history |
 | Ctrl + J | Open downloads |
 
-## Platform availability
+## Website preview
 
-| Platform | Status |
-| --- | --- |
-| Windows x64 | v1.0.1 |
-| macOS | Future target |
-| Linux | Future target |
-| Android | Future target |
+Open [index.html](index.html) locally in a browser to try the three themes, preview the feedback form, and explore the interactive demos. The search preview runs entirely on the page.
 
-SuperNova is an early independent browser project. Compatibility, visual behavior, and performance can vary across systems. macOS, Linux, and Android releases are not available yet.
+## Credits
 
-## Feedback and credits
-
-- Website and interactive feature demos — [novasuper.vercel.app](https://novasuper.vercel.app)
-- Releases — [GitHub Releases](https://github.com/japsaini0/SuperNova/releases)
-- Feedback and bug reports — [GitHub Issues](https://github.com/japsaini0/SuperNova/issues)
-
-Created by [Japjit Singh](https://github.com/japsaini0).
-
-SuperNova is built on the [Chromium project](https://www.chromium.org/). The Chromium project and its third-party components retain their respective licenses and notices, which can be viewed in the browser at `chrome://credits`. SuperNova is an independent project and is not affiliated with Google.
+Created by [Japjit Singh](https://github.com/japsaini0) and built on [Chromium](https://www.chromium.org/). Eclipse is independent of Google. Chromium and its third-party components retain their respective licenses and notices. See `chrome://credits` in Eclipse.

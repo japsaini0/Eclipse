@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Eclipse — Deep Space</title>
+  <defs>
+    <linearGradient id="night" gradientUnits="userSpaceOnUse" x1="64" y1="5" x2="192" y2="251">
+      <stop stop-color="#38246b"/><stop offset=".5" stop-color="#130c2a"/><stop offset="1" stop-color="#080512"/>
+    </linearGradient>
+    <linearGradient id="planet" gradientUnits="userSpaceOnUse" x1="125" y1="50" x2="131" y2="206">
+      <stop stop-color="#f4edff"/><stop offset=".5" stop-color="#a577ff"/><stop offset="1" stop-color="#4520ac"/>
+    </linearGradient>
+    <linearGradient id="orbit">
+      <stop stop-color="#b493ff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#d8c4ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" d="M128 5C222 5 251 34 251 128C251 222 222 251 128 251C34 251 5 222 5 128C5 34 34 5 128 5Z"/>
+  <path fill="#eee6ff" d="M57 38Q60.3 56.7 79 60Q60.3 63.3 57 82Q53.7 63.3 35 60Q53.7 56.7 57 38"/>
+  <g transform="rotate(-28 128 128)" fill="none" stroke-width="14">
+    <ellipse cx="128" cy="128" rx="113" ry="34" stroke="#9264ed"/>
+    <circle cx="128" cy="128" r="78" fill="url(#planet)"/>
+    <path stroke="#211242" stroke-width="29" d="M211.98 150.75A113 34 0 0 1 44.02 150.75"/>
+    <path stroke="url(#orbit)" d="M241 128A113 34 0 0 1 15 128"/>
+  </g>
+</svg>
