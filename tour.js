@@ -1,16 +1,17 @@
-// Leave blank to send visitors to the project's GitHub Releases page.
+// Add the direct installer URL here when it is available.
 const installerUrl = '';
 if (installerUrl) {
   const setup = document.querySelector('#setup-dialog');
-  document.querySelectorAll('[data-installer]').forEach(link => {
+  document.querySelectorAll('[data-installer]').forEach(button => {
+    const link = document.createElement('a');
+    link.className = button.className;
+    link.innerHTML = button.innerHTML;
+    link.dataset.installer = '';
     link.href = installerUrl;
-    link.removeAttribute('target');
     link.download = '';
-    if (!setup.contains(link)) link.addEventListener('click', () => setup.showModal());
+    if (!setup.contains(button)) link.addEventListener('click', () => setup.showModal());
+    button.replaceWith(link);
   });
-  document.querySelector('[data-source]').textContent = 'Windows installer';
-  document.querySelector('[data-install-label]').textContent = 'Download Eclipse';
-  document.querySelector('#download-step').textContent = 'Download the Eclipse installer for 64-bit Windows.';
 }
 
 const themes = document.querySelectorAll('.picker button');

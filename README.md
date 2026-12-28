@@ -9,7 +9,7 @@
 <p align="center">An independent Chromium browser for Windows with customizable new tabs, built-in ad blocking, and a built-in feedback form.</p>
 
 <p align="center">
-  <a href="https://github.com/japsaini0/Eclipse/releases"><strong>Windows x64 releases</strong></a>
+  <a href="#install-on-windows"><strong>Download Eclipse for Windows</strong></a>
   &nbsp;·&nbsp;
   <a href="#send-feedback">Send feedback</a>
   &nbsp;·&nbsp;
@@ -55,12 +55,14 @@ You can also report public issues on [GitHub](https://github.com/japsaini0/Eclip
 
 ## Install on Windows
 
-1. Open [Eclipse Releases](https://github.com/japsaini0/Eclipse/releases) and select the Windows x64 installer for your Intel or AMD PC.
+The direct download link will be added soon.
+
+1. Download the Eclipse installer for your 64-bit Intel or AMD PC.
 2. Verify the download against the release checksum when one is provided. Open the installer and follow the prompts.
 3. Launch Eclipse and choose your theme.
 4. To bring over bookmarks and supported Chrome preferences, open **Settings → Essentials → Your profile & imports → Import browser data**. Passwords use a separate CSV import.
 
-The installer is currently unsigned. Use the official release page and check the file before running it. To calculate its SHA-256 hash in PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath ".\installer.exe"` with the downloaded filename in place of `installer.exe`.
+The installer is currently unsigned. Use the official Eclipse download link and check the file before running it. To calculate its SHA-256 hash in PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath ".\installer.exe"` with the downloaded filename in place of `installer.exe`.
 
 Eclipse currently targets 64-bit Windows. There are no macOS, Linux, or mobile releases.
 

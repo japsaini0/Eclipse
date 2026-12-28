@@ -16,6 +16,7 @@
     <defs>
       <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
       <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     </defs>
   </svg>
   <header>
@@ -28,9 +29,9 @@
         <a href="#install">Setup</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="small" href="https://github.com/japsaini0/Eclipse/releases" target="_blank" rel="noopener">
-        Releases <svg aria-hidden="true"><use href="#arrow"/></svg>
-      </a>
+      <button class="small" data-installer type="button" disabled title="Download link coming soon">
+        Download <svg aria-hidden="true"><use href="#download"/></svg>
+      </button>
     </div>
   </header>
   <main>
@@ -40,10 +41,10 @@
         <div class="intro">
           <h1 id="title">Meet <span>Eclipse</span></h1>
           <p>A Chromium browser for Windows with built-in ad blocking, quick search, and a new tab you can make your own.</p>
-          <a class="cta" data-installer href="https://github.com/japsaini0/Eclipse/releases" target="_blank" rel="noopener">
-            <svg aria-hidden="true"><use href="#windows"/></svg>Get Eclipse for Windows
-          </a>
-          <div class="meta">Windows x64 <i></i> <span data-source>GitHub Releases</span></div>
+          <button class="cta" data-installer type="button" disabled title="Download link coming soon">
+            <svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows
+          </button>
+          <div class="meta">Windows x64</div>
         </div>
         <div class="themes" id="themes">
           <p id="theme-hint">Preview three themes, each with its own logo color.</p>
@@ -186,13 +187,13 @@
       <p class="eyebrow">Windows x64</p>
       <h2>Get started with Eclipse</h2>
       <ol>
-        <li><h3>Get the installer</h3><p id="download-step">Open GitHub Releases and choose the Windows x64 installer from the latest Eclipse release.</p></li>
+        <li><h3>Get the installer</h3><p>Download the Eclipse installer for 64-bit Windows.</p></li>
         <li><h3>Run setup</h3><p>Open the downloaded installer, follow the prompts, and launch Eclipse.</p></li>
         <li><h3>Choose your theme</h3><p>Pick a look on your first new tab. You can change it anytime with <b>Customize</b>.</p></li>
       </ol>
-      <a class="cta" data-installer href="https://github.com/japsaini0/Eclipse/releases" target="_blank" rel="noopener">
-        <svg aria-hidden="true"><use href="#windows"/></svg><span data-install-label>View Windows releases</span>
-      </a>
+      <button class="cta" data-installer type="button" disabled title="Download link coming soon">
+        <svg aria-hidden="true"><use href="#windows"/></svg>Download Eclipse
+      </button>
     </section>
     <section class="wrap faq" id="faq">
       <h2>Frequently asked questions</h2>
@@ -236,7 +237,7 @@
     <img data-logo src="logo-solar.svg" alt="">
     <h2 id="setup">Install Eclipse</h2>
     <p>Once the download finishes, open the Windows installer and follow the setup instructions.</p>
-    <a data-installer href="https://github.com/japsaini0/Eclipse/releases">Download again ↓</a>
+    <button class="small" data-installer type="button" disabled title="Download link coming soon">Download again ↓</button>
   </dialog>
 </body>
 </html>
