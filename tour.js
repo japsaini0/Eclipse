@@ -1,4 +1,4 @@
-const installerUrl = 'https://github.com/japsaini0/Eclipse/releases/download/v2.0.0/Eclipse-Setup-2.0.0-win-x64.exe';
+const installerUrl = 'https://github.com/japsaini0/Eclipse/releases/download/v2.0.1/Eclipse-Setup-2.0.1-win-x64.exe';
 if (installerUrl) {
   const setup = document.querySelector('#setup-dialog');
   document.querySelectorAll('[data-installer]').forEach(button => {
